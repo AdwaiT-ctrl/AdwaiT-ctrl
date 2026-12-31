@@ -28,6 +28,7 @@ I compared seven classifiers using same-day pollutant readings. The RBF SVM clas
 
 | Project | Engineering focus |
 | --- | --- |
+| [GridPeak](https://github.com/AdwaiT-ctrl/gridpeak) | Forecast next-day electricity demand peaks in Great Britain. Gradient boosting reduced mean absolute error by **23.2%** against a weekly baseline on a [90-day backtest](https://github.com/AdwaiT-ctrl/gridpeak#backtest-and-interpretation) ending December 2025. |
 | [LoRA and full fine-tuning](https://github.com/AdwaiT-ctrl/ai-assignment-5) | Compared four adapter ranks on 630 held-out restaurant records. Rank 64 scored 63.01 BLEU against 63.21 for full fine-tuning. |
 | [Distributed transformer training](https://github.com/AdwaiT-ctrl/ai-assignment-4) | Implemented data, tensor and pipeline parallelism in PyTorch, with tests for gradient synchronization, layer partitioning and pipeline schedules. |
 | [Character-level transformers](https://github.com/AdwaiT-ctrl/A2-FInal) | Connected a PyTorch decoder-only transformer to causal masking tests, corpus evaluation and pairwise judgments. |
