@@ -4,6 +4,8 @@ I’m a graduate student at CU Boulder focused on machine learning systems and b
 
 I work on model serving, reliable event processing and applied machine learning. My projects measure how design choices affect throughput, latency and model accuracy.
 
+**Interactive demos** · [Plan a Dublin bike transfer](https://adwait-ctrl.github.io/dockshift/) · [Explore Great Britain’s peak electricity demand](https://adwait-ctrl.github.io/gridpeak/)
+
 ## Selected projects
 
 ### [GPT-2 XL inference](https://github.com/AdwaiT-ctrl/ai-lab-6)
@@ -16,7 +18,7 @@ Continuous batching raised throughput from **763 to 1,061 tokens/s** on a 400-re
 
 I built a local service that matches replayed wildfire detections to saved locations. A persistent SQLite queue handles duplicate events, delayed retries and worker restarts. The dashboard shows why each event produced an alert or was rejected.
 
-[Watch the demo](https://youtu.be/eTjVr8YoKZw) · [Explore the service](https://github.com/AdwaiT-ctrl/firewatch/blob/main/firewatch/server.py)
+[Watch the demo](https://youtu.be/eTjVr8YoKZw) · [Validation results](https://github.com/AdwaiT-ctrl/firewatch/blob/main/FireWatch-validation.json) · [Explore the service](https://github.com/AdwaiT-ctrl/firewatch/blob/main/firewatch/server.py)
 
 ### [Air quality classification across 24 Indian cities](https://github.com/AdwaiT-ctrl/aqi-project-portfolio)
 
@@ -28,8 +30,9 @@ I compared seven classifiers using same-day pollutant readings. The RBF SVM clas
 
 | Project | Engineering focus |
 | --- | --- |
-| [DockShift](https://github.com/AdwaiT-ctrl/dockshift) | Forecast bike and dock shortages at 115 Dublin stations and assigned transfers with mixed-integer optimization. The planner beat a reactive policy on **57 of 84 [simulated shifts](https://github.com/AdwaiT-ctrl/dockshift#dispatch-quality)**. |
-| [GridPeak](https://github.com/AdwaiT-ctrl/gridpeak) | Forecast next-day electricity demand peaks in Great Britain. Gradient boosting reduced mean absolute error by **23.2%** against a weekly baseline on a [90-day backtest](https://github.com/AdwaiT-ctrl/gridpeak#backtest-and-interpretation) ending December 2025. |
+| [CloudPulse](https://github.com/AdwaiT-ctrl/cloudpulse) | Traced cloud cost anomalies to Kubernetes resources and generated patches for review. [Replaying 12,360 simulated billing messages](https://github.com/AdwaiT-ctrl/cloudpulse#measured-results) produced **zero duplicate charges**. |
+| [DockShift](https://github.com/AdwaiT-ctrl/dockshift) | Used demand forecasts and mixed-integer optimization to plan transfers across 115 Dublin bike stations. The planner beat a reactive policy on **[57 of 84 simulated shifts](https://github.com/AdwaiT-ctrl/dockshift#dispatch-quality)**. |
+| [GridPeak](https://github.com/AdwaiT-ctrl/gridpeak) | Predicted next-day electricity demand peaks in Great Britain. Gradient boosting reduced mean absolute error by **23.2%** against a weekly baseline in the [90-day reference backtest ending December 2025](https://github.com/AdwaiT-ctrl/gridpeak#backtest-and-interpretation). |
 | [LoRA and full fine-tuning](https://github.com/AdwaiT-ctrl/ai-assignment-5) | Compared four adapter ranks on 630 held-out restaurant records. Rank 64 scored 63.01 BLEU against 63.21 for full fine-tuning. |
 | [Distributed transformer training](https://github.com/AdwaiT-ctrl/ai-assignment-4) | Implemented data, tensor and pipeline parallelism in PyTorch, with tests for gradient synchronization, layer partitioning and pipeline schedules. |
 | [Character-level transformers](https://github.com/AdwaiT-ctrl/A2-FInal) | Connected a PyTorch decoder-only transformer to causal masking tests, corpus evaluation and pairwise judgments. |
