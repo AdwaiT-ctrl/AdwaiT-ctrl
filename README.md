@@ -4,7 +4,7 @@ I’m a graduate student at CU Boulder focused on machine learning systems and b
 
 I work on model serving, reliable event processing and applied machine learning. My projects measure how design choices affect throughput, latency and model accuracy.
 
-**Interactive demos** · [Plan a Dublin bike transfer](https://adwait-ctrl.github.io/dockshift/) · [Explore Great Britain’s peak electricity demand](https://adwait-ctrl.github.io/gridpeak/)
+**Interactive demos** · [Check a product recall](https://adwait-ctrl.github.io/recall-lens/) · [Plan a Dublin bike transfer](https://adwait-ctrl.github.io/dockshift/) · [Explore Great Britain’s peak electricity demand](https://adwait-ctrl.github.io/gridpeak/)
 
 ## Selected projects
 
@@ -30,6 +30,7 @@ I compared seven classifiers using same-day pollutant readings. The RBF SVM clas
 
 | Project | Engineering focus |
 | --- | --- |
+| [RecallLens](https://github.com/AdwaiT-ctrl/recall-lens) | Combined keyword and vector search across 1,878 U.S. recall notices. In a [replay of 496 caption searches](https://adwait-ctrl.github.io/recall-lens/#report), the model flagged **26 of 33 ranking errors** in 50 reviews. [Watch the 30-second demo](https://adwait-ctrl.github.io/recall-lens/demo.mp4) |
 | [CloudPulse](https://github.com/AdwaiT-ctrl/cloudpulse) | Traced cloud cost anomalies to Kubernetes resources and generated patches for review. [Replaying 12,360 simulated billing messages](https://github.com/AdwaiT-ctrl/cloudpulse#measured-results) produced **zero duplicate charges**. |
 | [DockShift](https://github.com/AdwaiT-ctrl/dockshift) | Used demand forecasts and mixed-integer optimization to plan transfers across 115 Dublin bike stations. The planner beat a reactive policy on **[57 of 84 simulated shifts](https://github.com/AdwaiT-ctrl/dockshift#dispatch-quality)**. |
 | [GridPeak](https://github.com/AdwaiT-ctrl/gridpeak) | Predicted next-day electricity demand peaks in Great Britain. Gradient boosting reduced mean absolute error by **23.2%** against a weekly baseline in the [90-day reference backtest ending December 2025](https://github.com/AdwaiT-ctrl/gridpeak#backtest-and-interpretation). |
